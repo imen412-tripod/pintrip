@@ -1,0 +1,63 @@
+[
+  {
+    "id": "pl_tsujihan",
+    "name": "츠지한 니혼바시 본점",
+    "address": "Nihonbashi, Chuo City, Tokyo 103-0027",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.6815,
+    "lng": 139.7745,
+    "category": "food",
+    "memo": "카이센동. 웨이팅 김",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "pl_torikatsu",
+    "name": "토리카츠 치킨",
+    "address": "Dogenzaka, Shibuya, Tokyo 150-0043",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.6585,
+    "lng": 139.6975,
+    "category": "food",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "pl_udonshin",
+    "name": "우동 신",
+    "address": "2 Chome-20-16 Yoyogi, Shibuya, Tokyo",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.6852,
+    "lng": 139.6987,
+    "category": "food",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "pl_isen",
+    "name": "Isen Honten",
+    "address": "3-chōme-40-3 Yushima, Bunkyo City, Tokyo",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.7076,
+    "lng": 139.7702,
+    "category": "food",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "pl_tsuboyaki",
+    "name": "Ginza Tsuboyaki-imo",
+    "address": "Ginza, Chuo City, Tokyo",
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.6717,
+    "lng": 139.765,
+    "category": "cafe",
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "tr_tokyo",
+    "title": "도쿄맛집",
+    "city": "Tokyo",
+    "startDate": "2027-01-27",
+    "endDate": "2027-01-30",
+    "days": [
+      { "date": "2027-01-27", "placeIds": ["pl_udonshin", "pl_torikatsu", "pl_tsujihan"] },
+      { "date": "2027-01-28", "placeIds": ["pl_isen"] },
+      { "date": "2027-01-29", "placeIds": [] },
+      { "date": "2027-01-30", "placeIds": [] }
+    ],
+    "ideaPlaceIds": ["pl_tsuboyaki"],
+    "createdAt": "2026-12-03T00:00:00.000Z",
+    "updatedAt": "2026-12-03T00:00:00.000Z"
+  }
+]

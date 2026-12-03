@@ -1,0 +1,24 @@
+{
+  "name": "pintrip",
+  "private": true,
+  "description": "핀트립 — SNS 링크로 여행 장소를 모으고 일정까지 만드는 여행 플래너 (IMEN412 Team Tripod)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c magenta,cyan \"npm run dev -w @pintrip/api\" \"npm run dev -w @pintrip/web\"",
+    "dev:web": "npm run dev -w @pintrip/web",
+    "dev:api": "npm run dev -w @pintrip/api",
+    "build": "npm run build -w @pintrip/web && npm run build -w @pintrip/api",
+    "build:web": "npm run build -w @pintrip/web",
+    "build:api": "npm run build -w @pintrip/api",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

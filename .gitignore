@@ -1,0 +1,24 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# web이 빌드 때 db/에서 복사해 오는 시드 데이터 (원본은 /db)
+apps/web/public/data/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs / os
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# JSON DB 임시 파일
+db/*.tmp
